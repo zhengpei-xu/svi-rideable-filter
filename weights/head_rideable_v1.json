@@ -23,7 +23,8 @@
       ]
     ],
     "fov": 90,
-    "size": 224
+    "size": 224,
+    "revision": "f9e44c814b77203eaa57a6bdbbd535f21ede1415"
   },
   "cv_all_labels": {
     "n": 1000,
@@ -31,5 +32,6 @@
     "noise_removed": 0.9105960264900662,
     "good_lost": 0.03868194842406877
   },
-  "trained_on": "workstation 700 (inner ring) + buffer_v1 300"
+  "trained_on": "1,000 hand-labelled Baidu panoramas, central Shanghai (labels/training_set_head_v1.csv)",
+  "features": "mean+max over views of DINOv2-base CLS"
 }
