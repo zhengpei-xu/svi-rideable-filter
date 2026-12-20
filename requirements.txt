@@ -1,0 +1,7 @@
+# tested with Python 3.11
+torch==2.16.0
+transformers==5.27.1
+numpy==2.4.6
+pandas==3.1.2
+pillow==13.0.0
+opencv-python-headless==5.1.0.95

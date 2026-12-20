@@ -1,0 +1,35 @@
+{
+  "variant": "cls_meanmax",
+  "threshold": 0.5,
+  "C": 0.01,
+  "store_spec": {
+    "backbone": "facebook/dinov2-base",
+    "views": [
+      [
+        0,
+        0
+      ],
+      [
+        90,
+        0
+      ],
+      [
+        180,
+        0
+      ],
+      [
+        270,
+        0
+      ]
+    ],
+    "fov": 90,
+    "size": 224
+  },
+  "cv_all_labels": {
+    "n": 1000,
+    "neg": 302,
+    "noise_removed": 0.9105960264900662,
+    "good_lost": 0.03868194842406877
+  },
+  "trained_on": "workstation 700 (inner ring) + buffer_v1 300"
+}
